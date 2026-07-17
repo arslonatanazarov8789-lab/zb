@@ -24,12 +24,12 @@ function updateWeather() {
     const randomUV = Math.floor(Math.random() * 10 + 1);
 
     // Ekrandagi ma'lumotlarni o'zgartirish
-    document.getElementById('city-name').innerText = ${formattedCity}, UZ;
-    document.getElementById('temperature').innerText = +${randomTemp}°C;
-    document.getElementById('humidity').innerText = ${randomHumidity}%;
-    document.getElementById('wind-speed').innerText = ${randomWind} m/s;
-    document.getElementById('pressure').innerText = ${randomPressure} mm sim. ust.;
-    document.getElementById('uv-index').innerText = ${randomUV} (Me'yor);
+    document.getElementById('city-name').innerText = `${formattedCity}, UZ`;
+    document.getElementById('temperature').innerText = `+${randomTemp}°C`;
+    document.getElementById('humidity').innerText = `${randomHumidity}%`;
+    document.getElementById('wind-speed').innerText = `${randomWind} m/s`;
+    document.getElementById('pressure').innerText = `${randomPressure} mm sim. ust.`;
+    document.getElementById('uv-index').innerText = `${randomUV} (Me'yor)`;
 
     // Bugungi sanani yangilash
     const options = { weekday: 'long', month: 'long', day: 'numeric' };
