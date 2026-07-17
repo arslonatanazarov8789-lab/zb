@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Ob-Havo</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="weather-container">
+        <header class="search-box">
+            <i class="fa-solid fa-location-dot"></i>
+            <input type="text" id="city-input" placeholder="Shahar yoki viloyatni kiriting..." value="Toshkent">
+            <button id="search-btn"><i class="fa-solid fa-magnifying-glass"></i></button>
+        </header>
+
+        <main class="weather-main">
+            <div class="location">
+                <h1 id="city-name">Toshkent, UZ</h1>
+                <p id="current-date">Bugun, 17 Iyul</p>
+            </div>
+
+            <div class="weather-status">
+                <span id="temperature">+32°C</span>
+                <p id="weather-desc">Quyoshli / Musaffo osmon</p>
+            </div>
+        </main>
+
+        <section class="weather-details">
+            <div class="detail-card">
+                <i class="fa-solid fa-droplet"></i>
+                <div>
+                    <p>Namlik</p>
+                    <span id="humidity">45%</span>
+                </div>
+            </div>
+            <div class="detail-card">
+                <i class="fa-solid fa-wind"></i>
+                <div>
+                    <p>Shamol</p>
+                    <span id="wind-speed">5.4 m/s</span>
+                </div>
+            </div>
+            <div class="detail-card">
+                <i class="fa-solid fa-compress"></i>
+                <div>
+                    <p>Bosim</p>
+                    <span id="pressure">756 mm sim. ust.</span>
+                </div>
+            </div>
+            <div class="detail-card">
+                <i class="fa-solid fa-sun"></i>
+                <div>
+                    <p>UV Indeks</p>
+                    <span id="uv-index">6 (Yuqori)</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="forecast-section">
+            <h3>Kutilayotgan kunlar</h3>
+            <div class="forecast-container">
+                <div class="forecast-card">
+                    <p>Ertaga</p>
+                    <i class="fa-solid fa-cloud-sun"></i>
+                    <span>+33°C</span>
+                </div>
+                <div class="forecast-card">
+                    <p>Shanba</p>
+                    <i class="fa-solid fa-cloud"></i>
+                    <span>+30°C</span>
+                </div>
+                <div class="forecast-card">
+                    <p>Yakshanba</p>
+                    <i class="fa-solid fa-cloud-showers-heavy"></i>
+                    <span>+28°C</span>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
